@@ -19,6 +19,4 @@ Kebanyakan project saya dikerjakan dengan Python dan Jupyter Notebook.
 | Project | Tentang |
 |---|---|
 | [Idx-scaner](https://github.com/KsmaJatt/Idx-scaner) | Scanner saham Bursa Efek Indonesia (IDX) dengan Python |
-| [Projek-KA-](https://github.com/KsmaJatt/Projek-KA-) | Prediksi status self-made vs warisan miliarder Forbes 2024 dengan Random Forest |
-| [Projek-Data-Wrangling-Kel-12](https://github.com/KsmaJatt/Projek-Data-Wrangling-Kel-12) | Pembersihan dan pengolahan data (data wrangling) |
-| [Converter-PDF-and-Word](https://github.com/KsmaJatt/Converter-PDF-and-Word) | Alat konversi file PDF ↔ Word |
+
