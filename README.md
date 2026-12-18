@@ -18,5 +18,5 @@ Kebanyakan project saya dikerjakan dengan Python dan Jupyter Notebook.
 
 | Project | Tentang |
 |---|---|
-| [Idx-scaner](https://github.com/KsmaJatt/NusaSentiment) | Sebuah dashboard analisis saham Bursa Efek Indonesia (BEI) berbasis Python yang mengintegrasikan data harga saham, analisis sentimen berita menggunakan Natural Language Processing (NLP), serta prediksi arah harga dan volatilitas saham menggunakan Machine Learning. Dilengkapi dengan visualisasi interaktif, pencarian saham dinamis, backtesting, dan pembaruan data otomatis setiap hari. |
+| [NusaSentiment](https://github.com/KsmaJatt/NusaSentiment) | Sebuah dashboard analisis saham Bursa Efek Indonesia (BEI) berbasis Python yang mengintegrasikan data harga saham, analisis sentimen berita menggunakan Natural Language Processing (NLP), serta prediksi arah harga dan volatilitas saham menggunakan Machine Learning. Dilengkapi dengan visualisasi interaktif, pencarian saham dinamis, backtesting, dan pembaruan data otomatis setiap hari. |
 
